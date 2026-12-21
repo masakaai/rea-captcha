@@ -7,6 +7,8 @@
 
 # rea-captcha
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-masakaai-rea-captcha-70fd2d7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-masakaai-rea-captcha-70fd2d7e)
+
 **ブラウザー Agent 向け、ローカルファーストの検証チャレンジ検出と人間への引き継ぎ。**
 
 [![npm](https://img.shields.io/npm/v/rea-captcha.svg)](https://www.npmjs.com/package/rea-captcha)

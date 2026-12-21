@@ -1,5 +1,7 @@
 <h1 align="center">rea-captcha</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-masakaai-rea-captcha-70fd2d7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-masakaai-rea-captcha-70fd2d7e)
+
 <p align="center"><strong>Keep Browser Use tasks alive through CAPTCHA handoff.</strong></p>
 
 <p align="center">
