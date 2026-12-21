@@ -2,6 +2,8 @@
 
 # rea-captcha
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-masakaai-rea-captcha-70fd2d7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-masakaai-rea-captcha-70fd2d7e)
+
 **Deteksi tantangan verifikasi yang mengutamakan lokal dan serah-terima manusia yang aman untuk agen browser.**
 
 [![npm](https://img.shields.io/npm/v/rea-captcha.svg)](https://www.npmjs.com/package/rea-captcha) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-rea--captcha-5c6ac4.svg)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.masakaai%2Frea-captcha) [![skills.sh](https://skills.sh/b/masakaai/rea-captcha)](https://skills.sh/masakaai/rea-captcha/rea-captcha) [![Discord](https://img.shields.io/discord/1555850967147356162?label=Discord&logo=discord&color=5865F2)](https://discord.gg/8Ybc32NcMt)

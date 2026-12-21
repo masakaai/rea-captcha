@@ -7,6 +7,8 @@
 
 # rea-captcha
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-masakaai-rea-captcha-70fd2d7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-masakaai-rea-captcha-70fd2d7e)
+
 **面向浏览器 Agent 的本地优先验证挑战识别与人工接管。**
 
 [![npm](https://img.shields.io/npm/v/rea-captcha.svg)](https://www.npmjs.com/package/rea-captcha)
